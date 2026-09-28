@@ -4,7 +4,6 @@
 
 | Tipo | Restricción | Consecuencia en el diseño |
 |---|---|---|
-| Tiempo | 4 días entre el enunciado y la entrega | Se reutiliza la misma estructura lógica en CODESYS y OpenPLC |
 | Presupuesto | Componentes de bajo costo | Arduino como PLC, sensores IR FC-51, motores DC con caja reductora |
 | Técnica | Sin sistema de visión artificial | Clasificación por tamaño mecánica (canal de rieles divergentes) |
 | Técnica | El Arduino trabaja a 5 V y no puede alimentar cargas | Motores y luces de 12 V conmutados con módulo de relés; fuente de 12 V independiente con tierra común |
