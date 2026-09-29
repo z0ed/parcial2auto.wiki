@@ -5,8 +5,8 @@ Universidad de La Sabana – 2026-2
 
 | Integrante | Rol principal |
 |---|---|
-| [Nombre 1] | [ver página *Roles y contribuciones*] |
-| [Nombre 2] | [ver página *Roles y contribuciones*] |
+| Diego Olmedo | Diseño  y Codificado de Logica Ladder|
+| Nicolas Mejia | Diseño de Circuito y Cableado|
 
 ## Resumen
 
