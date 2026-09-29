@@ -1,4 +1,4 @@
-# 6. HMI en CODESYS (Visualización)
+ HMI en CODESYS (Visualización)
 
 Objeto de visualización: `HMI_Empaque`, en la misma aplicación que `PLC_PRG`. Se ejecuta en línea sobre la simulación de CODESYS.
 
@@ -37,6 +37,14 @@ Objeto de visualización: `HMI_Empaque`, en la misma aplicación que `PLC_PRG`. 
 | Cambiando caja | `PLC_PRG.CHANGING` | Etapa activa |
 | Sensor virtual: caja llena | `PLC_PRG.C_FRUIT.Q` | Conteo de mandarinas completo |
 | Meta cumplida | `PLC_PRG.DONE` | Se completaron las cajas del día |
+
+### Contadores y título
+
+| Elemento | Tipo | Texto | Variable |
+|---|---|---|---|
+| Título | Texto | `FRUVER 1A – LÍNEA DE EMPAQUE EXPORTACIÓN` | — |
+| Contador de mandarinas | Texto | `Mandarinas en caja: %d` | `PLC_PRG.C_FRUIT.CV` |
+| Contador de cajas | Texto | `Cajas completadas: %d` | `PLC_PRG.C_BOX.CV` |
 
 ## Criterios de diseño (ISA-101)
 
