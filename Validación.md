@@ -11,10 +11,10 @@ Condiciones: modo simulación de CODESYS, `PT_FRUIT = 1 s`, `PT_BOX = 3 s`, `FRU
 | 3 | Pausa (física) | `STOP_PB` = FALSE | Igual que la prueba 2 | Cumple |
 | 4 | Emergencia (HMI) | E-STOP | Todo apagado, luz roja; START bloqueado; RESET no funciona con E-STOP activo | Cumple |
 | 5 | Recuperación | Liberar E-STOP + RESET + START | Luz roja se apaga; continúa sin perder `C_BOX` | Cumple |
-| 6 | Emergencia (física) | `ESTOP` = FALSE | Igual que la prueba 4 | [completar] |
-| 7 | RESET en marcha | RESET con la máquina andando | No tiene efecto | [completar] |
+| 6 | Emergencia (física) | `ESTOP` = FALSE | Igual que la prueba 4 | cumple |
+| 7 | RESET en marcha | RESET con la máquina andando | No tiene efecto | cumple |
 | 8 | Meta cumplida | Dejar completar 3 cajas | `DONE`, todo detenido; START bloqueado; RESET reinicia `C_BOX` | Cumple |
-| 9 | STOP en cambio de caja | STOP y START durante M2 | M2 reanuda; el temporizador de cambio de caja reinicia su conteo | [completar] |
+| 9 | STOP en cambio de caja | STOP y START durante M2 | M2 reanuda; el temporizador de cambio de caja reinicia su conteo | cumple|
 
 > Adjunten capturas o fragmentos del video como evidencia de cada prueba.
 
@@ -35,8 +35,8 @@ Condiciones: modo simulación de CODESYS, `PT_FRUIT = 1 s`, `PT_BOX = 3 s`, `FRU
 | # | Prueba | Resultado esperado | Resultado |
 |---|---|---|---|
 | 1 | Ciclo normal con fruta real | El sensor IR cuenta cada mandarina; al llegar a N, cambio de caja hasta que el sensor IR detecta la caja nueva | [completar] |
-| 2 | START sin caja | La banda 1 no arranca (enclavamiento `BOX_DET`) | [completar] |
-| 3 | E-STOP físico | Todo se detiene, luz roja; al soltar sigue en falla; rearme con RESET | [completar] |
+| 2 | START sin caja | La banda 1 no arranca (enclavamiento `BOX_DET`) |  |
+| 3 | E-STOP físico | Todo se detiene, luz roja; al soltar sigue en falla; rearme con RESET | |
 | 4 | STOP físico | Pausa; START continúa | [completar] |
-| 5 | Sin fruta durante 15 s | Luz roja (anomalía por vigilancia) | [completar] |
-| 6 | Caja atascada (no llega en 10 s) | Luz roja (anomalía por vigilancia) | [completar] |
+| 5 | Sin fruta durante 15 s | Luz roja (anomalía por vigilancia) |  |
+| 6 | Caja atascada (no llega en 10 s) | Luz roja (anomalía por vigilancia) |  |
