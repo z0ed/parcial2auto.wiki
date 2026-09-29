@@ -1,4 +1,4 @@
-# 4. Definición de variables
+ Definición de variables
 
 Atributos: **Entrada**, **Salida**, **Relé interno**, **Tiempo**, **Contador** (y *Parámetro* para constantes de configuración).
 
@@ -7,15 +7,16 @@ Atributos: **Entrada**, **Salida**, **Relé interno**, **Tiempo**, **Contador** 
 | Nombre | Atributo | Tipo | Descripción |
 |---|---|---|---|
 | `START_PB` | Entrada | BOOL | Pulsador verde de arranque, contacto NA |
-| `STOP_PB` | Entrada | BOOL | Pulsador rojo de parada, contacto **NC** (TRUE = no presionado) |
-| `ESTOP` | Entrada | BOOL | Parada de emergencia tipo hongo, contacto **NC** (TRUE = no presionado) |
+| `STOP_PB` | Entrada | BOOL | Pulsador de parada con lógica **NC** (TRUE = no presionado) |
+| `ESTOP` | Entrada | BOOL | Parada de emergencia con lógica **NC** (TRUE = no presionado) |
 | `RESET_PB` | Entrada | BOOL | Pulsador de rearme, contacto NA |
 | `HMI_START` | Entrada (HMI) | BOOL | Botón START del HMI (momentáneo) |
 | `HMI_STOP` | Entrada (HMI) | BOOL | Botón STOP del HMI (momentáneo) |
 | `HMI_ESTOP` | Entrada (HMI) | BOOL | Botón E-STOP del HMI (enclavado, como el hongo real) |
 | `HMI_RESET` | Entrada (HMI) | BOOL | Botón RESET del HMI (momentáneo) |
 | `S_FRUIT` | Entrada | BOOL | *(Solo prototipo)* Sensor IR a la salida de la banda 1 |
-| `S_BOX` | Entrada | BOOL | *(Solo prototipo)* Final de carrera: caja en posición |
+| `S_BOX` | Entrada | BOOL | *(Solo prototipo)* Sensor IR de caja (FC-51), activo en bajo |
+| `BOX_DET` | Relé interno | BOOL | *(Solo prototipo)* Caja en posición (`S_BOX` invertido) |
 
 ## Salidas
 
