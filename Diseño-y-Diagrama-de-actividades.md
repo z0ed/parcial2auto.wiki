@@ -1,6 +1,6 @@
  Diseño: secuencia y diagrama de actividades
 
-# 3. Diseño: secuencia y diagrama de actividades
+Diseño: secuencia y diagrama de actividades
 
 ## Estados del proceso
 
