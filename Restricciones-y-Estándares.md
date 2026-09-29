@@ -1,4 +1,4 @@
-# 2. Restricciones de diseño y estándares aplicados
+ Restricciones de diseño y estándares aplicados
 
 ## Restricciones de diseño identificadas
 
