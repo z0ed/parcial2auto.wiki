@@ -1,4 +1,4 @@
-# 5. Programación LADDER en CODESYS (control por tiempo)
+ Programación LADDER en CODESYS (control por tiempo)
 
 Programa: `PLC_PRG` en lenguaje LD (IEC 61131-3), ejecutado por la `MainTask` cíclica. Los networks se ejecutan en orden, de arriba hacia abajo, en cada ciclo de scan.
 
