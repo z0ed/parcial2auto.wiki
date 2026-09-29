@@ -34,7 +34,7 @@ Condiciones: modo simulación de CODESYS, `PT_FRUIT = 1 s`, `PT_BOX = 3 s`, `FRU
 
 | # | Prueba | Resultado esperado | Resultado |
 |---|---|---|---|
-| 1 | Ciclo normal con fruta real | El sensor IR cuenta cada mandarina; al llegar a N, cambio de caja hasta que el sensor IR detecta la caja nueva | [completar] |
+| 1 | Ciclo normal con fruta real | El sensor IR cuenta cada mandarina; al llegar a N, cambio de caja hasta que el sensor IR detecta la caja nueva | |
 | 2 | START sin caja | La banda 1 no arranca (enclavamiento `BOX_DET`) |  |
 | 3 | E-STOP físico | Todo se detiene, luz roja; al soltar sigue en falla; rearme con RESET | |
 | 4 | STOP físico | Pausa; START continúa | [completar] |
