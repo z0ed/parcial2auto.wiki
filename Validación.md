@@ -1,6 +1,6 @@
 Validación
 
-## 8.1 Simulación (CODESYS + HMI)
+Simulación (CODESYS + HMI)
 
 Condiciones: modo simulación de CODESYS, `PT_FRUIT = 1 s`, `PT_BOX = 3 s`, `FRUITS_PER_BOX = 5`, `BOX_TARGET = 3`.
 
@@ -30,7 +30,7 @@ Condiciones: modo simulación de CODESYS, `PT_FRUIT = 1 s`, `PT_BOX = 3 s`, `FRU
 
 **Comportamiento conocido:** si se presiona STOP durante el cambio de caja, al reanudar el temporizador de cambio de caja vuelve a contar desde cero (TON se reinicia al perder la entrada). En la versión con sensores esto no ocurre, porque el cambio de caja termina cuando el sensor IR detecta la caja.
 
-## 8.2 Prototipo físico (OpenPLC)
+ Prototipo físico (OpenPLC)
 
 | # | Prueba | Resultado esperado | Resultado |
 |---|---|---|---|
